@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AROMBHOK</title>
+  <meta name="description" content="AROMBHOK short films and visual storytelling.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <!-- Header is built by js/main.js -->
+  <header id="header"></header>
+
+  <main>
+    <!-- Hero: name, tagline, introduction -->
+    <section class="hero wrap">
+      <!-- Title: logo, then name. REPLACE images/logo.png to change the logo -->
+      <h1 class="hero-title"><img src="images/logo.png" alt="" width="400" height="400"><span>AROMBHOK</span></h1>
+      <p class="lead">Every Story Has a Beginning.</p>
+      <p class="narrow">We make short films, creative videos and visual stories. Step inside our small cinema and open the door.</p>
+      <div class="actions"><a class="btn" href="#cinema">Enter the Cinema</a></div>
+    </section>
+
+    <!-- The Film Door (generated from js/data.js) -->
+    <section class="theatre" id="cinema">
+      <h2 class="section-title">The Film Door</h2>
+      <div id="doors"></div>
+      <div id="door-info" class="wrap" aria-live="polite"></div>
+    </section>
+
+    <!-- Featured posters -->
+    <section class="section wrap">
+      <h2 class="section-title">Featured Posters</h2>
+      <div id="gallery" class="grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer is built from js/data.js -->
+  <footer id="footer"></footer>
+
+  <noscript><p style="text-align:center;padding:20px">Please enable JavaScript to see the films.</p></noscript>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

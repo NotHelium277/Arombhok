@@ -38,18 +38,18 @@ const FILMS = [
     synopsis: "Haunted by the memories of past bullying and ragging, a young boy struggles with deep psychological trauma that continues to shape his present life. As the scars of his past resurface, he faces an emotional battle between confronting those who broke him and finding the courage to overcome the pain buried within.",
     youtube: "https://www.youtube.com/"                            // REPLACE LINK 1
   },
-  /*{
-    id: "after-the-rain",
-    title: "After the Rain",                                       // sample title
-    poster: "images/poster2.jpg",    // REPLACE POSTER 2
-    year: "2026",
+  {
+    id: "Curse Card",
+    title: "Curse Card",                                       // sample title
+    poster: "images/poster2.jpeg",    // REPLACE POSTER 2
+    year: "2027",
     release: "Coming soon",
-    genre: "Romance",
-    short: "Two strangers, one shelter, one evening.",
-    synopsis: "A sudden monsoon storm traps two strangers under the same tea stall. By the time the sky clears, each has told the other something they have never said aloud.",
+    genre: "Psychological thriller",
+    short: "What happens when someone tries to fix something that was never meant to be changed? ",
+    synopsis: "",
     youtube: "https://www.youtube.com/"                            // REPLACE LINK 2
   },
-  {
+  /*{
     id: "platform-nine",
     title: "The Night Platform",                                   // sample title
     poster: "images/poster3.jpg",   // REPLACE POSTER 3
